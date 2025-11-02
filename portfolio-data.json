@@ -1,0 +1,167 @@
+{
+    "personalInfo": {
+        "name": "Akshara Daram",
+        "headline": "B.Tech - Computer Science and Engineering, VNIT Nagpur",
+        "email": "aksharadaram18@gmail.com",
+        "github": "https://github.com/Aksharadaram",
+        "linkedin": "https://www.linkedin.com/in/akshara-daram-568490332",
+        "imageUrl": "https://placehold.co/400x400/e0f2fe/3b82f6?text=AD&font=inter"
+    },
+    "about": "A Computer Science and Engineering student at VNIT Nagpur. Passionate about Web Development, Machine Learning, and building efficient software solutions.",
+    "skills": [
+        {
+            "category": "Languages",
+            "items": [
+                {
+                    "description": "Solved complex algorithmic problems using C++.",
+                    "example": "Applied in: Coursework and competitive programming."
+                },
+                {
+                    "description": "Developed inventory and memory management systems in C.",
+                    "example": "Applied in: Pharmacy Inventory, Mini-Shell, & Buddy System projects."
+                },
+                 {
+                    "description": "Used Java for object-oriented design.",
+                    "example": "Applied in: Library Management System project."
+                }
+            ]
+        },
+        {
+            "category": "Web Development",
+            "items": [
+                {
+                    "description": "Built responsive and semantic UIs using HTML & CSS.",
+                    "example": "Applied in: Health Management System project."
+                },
+                {
+                    "description": "Implemented interactive frontend features using JavaScript.",
+                    "example": "Applied in: Health Management System project."
+                },
+                {
+                    "description": "Designed database schemas and wrote queries for MYSQL.",
+                    "example": "Applied in: Health Management System project."
+                }
+            ]
+        },
+        {
+            "category": "Tools & Concepts",
+            "items": [
+                 {
+                    "description": "Strong understanding of Data Structures, Algorithms, and OOP.",
+                    "example": "Applied in: All major projects (Pharmacy, Library, Buddy System)."
+                },
+                {
+                    "description": "Proficient with Linux environment and system calls.",
+                    "example": "Applied in: Mini-Shell project."
+                },
+                {
+                    "description": "Used Git & GitHub for version control across all projects.",
+                    "example": "Applied in: All projects."
+                }
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "title": "Pharmacy Inventory Management",
+            "description": "Built two versions (Linked Lists & B-Trees) to manage medications, suppliers, and sales, featuring stock alerts and expiry notifications.",
+            "tech": ["C", "Linked Lists", "B-Trees", "Stack", "Queue", "File Handling"],
+            "links": [
+                { "name": "GitHub (Linked Lists)", "url": "https://github.com/Aksharadaram/Pharmacy-Managment-linkedlists" },
+                { "name": "GitHub (B-trees)", "url": "https://github.com/Aksharadaram/Pharmacy-Management---B-trees" }
+            ],
+            "caseStudy": {
+                "problem": "Pharmacies need an efficient way to manage medication inventory, track sales, handle supplier data, and get alerts for low stock or expiring items.",
+                "challenge": "The main challenge was choosing the most efficient data structure for storing and retrieving thousands of medication records. I had to compare the real-world performance of Linked Lists vs. B-Trees for search, insertion, and deletion operations.",
+                "takeaway": "I learned how to apply complex data structures to a real-world problem. The B-Tree implementation showed significantly better performance for a large dataset, demonstrating the importance of data structure selection in system scalability."
+            }
+        },
+        {
+            "title": "Library Management System",
+            "description": "A Java-based OOP system with Book, Student, and Librarian classes. Features include book issue/return, fine calculation, and exception handling.",
+            "tech": ["Java", "OOP", "Exception Handling"],
+            "links": [
+                { "name": "GitHub", "url": "https://github.com/Aksharadaram/Library-system-OOP" }
+            ],
+            "caseStudy": {
+                "problem": "A library needed a digital system to manage its collection of books and track borrowing, returns, and fines for students and members.",
+                "challenge": "The key challenge was to design a robust system using Object-Oriented principles. This involved creating a clear class hierarchy (User, Student, Librarian, Book) and implementing polymorphism for different user types. Handling exceptions, like a user trying to borrow an unavailable book, was also critical.",
+                "takeaway": "This project solidified my understanding of OOP (Inheritance, Polymorphism). I learned to design a modular, menu-driven system and the importance of robust exception handling for creating a fault-tolerant user experience."
+            }
+        },
+        {
+            "title": "Mini-Shell (Command Line Interpreter)",
+            "description": "A C-based interpreter replicating core shell functionalities like process management, input parsing, and I/O redirection.",
+            "tech": ["C", "Linux System Calls", "Signal Handling"],
+            "links": [
+                { "name": "GitHub", "url": "https://github.com/Aksharadaram/Mini-Shell" }
+            ],
+            "caseStudy": {
+                "problem": "To understand the inner workings of a command-line shell by building a simplified version from scratch.",
+                "challenge": "This was a deep dive into low-level systems programming. The hardest parts were correctly managing process lifecycles with `fork()` and `exec()`, implementing I/O redirection (`<`, `>`), and handling signals (like Ctrl+C) gracefully.",
+                "takeaway": "I gained a strong grasp of process management, inter-process communication, and file descriptors in a Linux environment. It was a challenging but rewarding project that demystified how operating systems execute commands."
+            }
+        },
+        {
+            "title": "Health Management System",
+            "description": "Designed and developed the frontend for a health website with modules for appointments, doctor availability, and health records.",
+            "tech": ["HTML", "CSS", "JavaScript", "MYSQL"],
+            "links": [
+                { "name": "GitHub", "url": "https://github.com/Aksharadaram/Health_Management_System" }
+            ],
+            "caseStudy": {
+                "problem": "Patients and doctors needed a clean, user-friendly web interface to manage appointments, view doctor schedules, and access health records.",
+                "challenge": "The challenge was to design a clean, responsive, and intuitive user interface from scratch using just HTML and CSS. I also designed the database schema with SQL, planning how the frontend would eventually connect to a backend to manage the data dynamically.",
+                "takeaway": "I learned to develop a modular and responsive frontend and how to plan a database schema (using MySQL) to support the required features. This project was a great foundation for full-stack development."
+            }
+        },
+        {
+            "title": "Buddy System Memory Manager",
+            "description": "Implemented a custom heap memory manager in C using the Buddy System algorithm to minimize fragmentation.",
+            "tech": ["C", "Buddy System", "VS Code"],
+            "links": [
+                { "name": "GitHub", "url": "https://github.com/Aksharadaram/Buddy-System" }
+            ],
+            "caseStudy": {
+                "problem": "Standard memory allocation can lead to external fragmentation, where free memory is broken into small, unusable pieces. The Buddy System is an algorithm designed to minimize this.",
+                "challenge": "The complexity was in the details: managing the free lists for different block sizes, correctly splitting larger blocks when an allocation request was made, and efficiently merging 'buddy' blocks back together when memory was freed.",
+                "takeaway": "This project gave me a much deeper understanding of dynamic memory management, pointers, and bit manipulation. It was a fantastic exercise in implementing a classic, complex computer science algorithm."
+            }
+        }
+    ],
+    "education": [
+        {
+            "degree": "B.Tech. Computer Science & Engineering",
+            "institution": "Visvesvaraya National Institute of Technology, Nagpur",
+            "year": "2023 - 2027",
+            "score": "CGPA: 7.97",
+            "coursework": ["Data Structures", "OOP", "Concepts in Programming Languages"]
+        },
+        {
+            "degree": "CLASS XII (HSC)",
+            "institution": "Narayana Junior College, Kollur, Hyderabad",
+            "year": "2023",
+            "score": "97.8%",
+            "coursework": ["Physics", "Chemistry", "Mathematics"]
+        },
+        {
+            "degree": "CLASS X (SSC)",
+            "institution": "Sri Chaitanya high School, Kompally, Hyderabad",
+            "year": "2023",
+            "score": "10 CGPA",
+            "coursework": ["General Science", "Mathematics", "Social Studies"]
+        }
+    ],
+    "awards": [
+        {
+            "title": "Best Technical Solution",
+            "issuer": "CodeWave Hackathon 2024",
+            "description": "Won the 'Best Technical Solution' track for our project, recognized for its efficient data structure implementation and clean code."
+        },
+        {
+            "title": "Community Spotlight",
+            "issuer": "DevHub Online Forum",
+            "description": "Featured in the monthly 'Community Spotlight' for developing and sharing a C-based Pharmacy Management project with the community."
+        }
+    ]
+}

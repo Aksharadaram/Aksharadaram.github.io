@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Akshara Daram — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-slate-50 font-sans text-slate-900 dark:bg-slate-900 dark:text-slate-100">
+
+<header class="sticky top-0 z-50 w-full bg-white/95 shadow-sm backdrop-blur-sm dark:bg-slate-900/95 dark:shadow-slate-800">
+  <div class="container mx-auto px-4">
+    <div class="flex h-16 items-center justify-between">
+      <a class="text-xl font-bold dark:text-white" href="#">Akshara Daram</a>
+
+      <div class="flex items-center gap-6">
+
+        <nav class="hidden md:flex">
+          <ul class="flex items-center space-x-6">
+            <li><a href="#hero" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Home</a></li>
+            <li><a href="#skills" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Skills</a></li>
+            <li><a href="#projects" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Projects</a></li>
+            <li><a href="#education" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Education</a></li>
+            <li><a href="#awards" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Awards</a></li>
+            <li><a href="#contact" class="font-medium text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-500">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <button id="theme-toggle" class="h-8 w-8 rounded-full p-1.5 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+            <svg id="theme-icon-sun" class="h-full w-full hidden" fill="none" stroke-width="2" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-6.364-.386 1.591-1.591M3 12H.75m.386-6.364 1.591 1.591M12 12a2.25 2.25 0 0 1-2.25 2.25A2.25 2.25 0 0 1 7.5 12a2.25 2.25 0 0 1 2.25-2.25A2.25 2.25 0 0 1 12 12Z"></path></svg>
+            <svg id="theme-icon-moon" class="h-full w-full hidden" fill="none" stroke-width="2" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25c0 5.385 4.365 9.75 9.75 9.75 3.974 0 7.403-2.373 8.997-5.748Z"></path></svg>
+          </button>
+
+          <button id="navToggle" class="text-slate-900 md:hidden dark:text-slate-100">
+            <svg class="h-6 w-6" fill="none" stroke-width="1.5" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path></svg>
+          </button>
+        </div>
+      
+      </div>
+      </div>
+  </div>
+  
+  <div id="navList" class="hidden shadow-lg md:hidden dark:bg-slate-800">
+    <ul class="flex flex-col space-y-1 px-4 pb-4 pt-2">
+      <li><a href="#hero" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Home</a></li>
+      <li><a href="#skills" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Skills</a></li>
+      <li><a href="#projects" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Projects</a></li>
+      <li><a href="#education" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Education</a></li>
+      <li><a href="#awards" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Awards</a></li>
+      <li><a href="#contact" class="block rounded-md px-3 py-2 text-base font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section id="hero" class="container mx-auto min-h-[calc(100vh-4rem)] px-4 py-16 md:py-24">
+  <div class="grid items-center gap-12 md:grid-cols-2">
+    <div class="flex flex-col space-y-6">
+      <h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl dark:text-white">
+        Hi, I'm 
+        <span class="animated-gradient-text">Akshara Daram</span>
+      </h1>
+      <p class="text-lg text-slate-600 dark:text-slate-300" id="aboutText"></p>
+      
+      <div class="text-2xl font-semibold text-slate-800 dark:text-slate-200">
+        I am a <span id="typewriter-text" class="text-blue-600 dark:text-blue-500"></span>
+      </div>
+      
+      <div class="flex flex-col gap-4 sm:flex-row">
+        <a href="#contact" class="flex w-full items-center justify-center rounded-lg bg-blue-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-all hover:bg-blue-700">
+          Contact Me
+        </a>
+        <a href="Akshara Daram_resume.pdf" download="Akshara Daram - Resume.pdf" class="flex w-full items-center justify-center rounded-lg border border-slate-300 bg-white px-6 py-3 text-base font-semibold text-slate-700 shadow-sm transition-all hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700">
+          Download Resume
+          <svg class="ml-2 h-5 w-5" fill="none" stroke-width="1.5" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg>
+        </a>
+      </div>
+      
+      <div id="social-links-container" class="flex space-x-6 pt-4">
+        </div>
+    </div>
+    
+    <div class="flex h-96 w-96 justify-self-center">
+      <img 
+        id="hero-image"
+        class="h-full w-full rounded-full object-cover shadow-xl" 
+        src="hero-image.jpg" 
+        alt="Akshara Daram"
+      >
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="fade-in-section bg-white py-24 sm:py-32 dark:bg-slate-800">
+  <div class="container mx-auto max-w-7xl px-4">
+    <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl dark:text-white">Relevant Experience + Skills</h2>
+    <div id="skills-container" class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+  </div>
+</section>
+
+<section id="projects" class="fade-in-section py-24 sm:py-32">
+  <div class="container mx-auto max-w-7xl px-4">
+    <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl dark:text-white">Projects</h2>
+    <div id="projects-container" class="mt-16 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+  </div>
+</section>
+
+<section id="education" class="fade-in-section bg-white py-24 sm:py-32 dark:bg-slate-800">
+  <div class="container mx-auto max-w-4xl px-4">
+    <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl dark:text-white">Education</h2>
+    <div id="education-container" class="mt-16 space-y-6">
+      </div>
+  </div>
+</section>
+
+<section id="awards" class="fade-in-section py-24 sm:py-32">
+  <div class="container mx-auto max-w-4xl px-4">
+    <h2 class="text-center text-3xl font-bold tracking-tight sm:text-4xl dark:text-white">Awards & Recognition</h2>
+    <div id="awards-container" class="mt-16 space-y-6">
+      </div>
+  </div>
+</section>
+
+
+<section id="hobbies" class="fade-in-section bg-white py-24 sm:py-32 dark:bg-slate-800">
+  <div class="container mx-auto max-w-4xl px-4 text-center">
+    <h2 class="text-3xl font-bold tracking-tight sm:text-4xl dark:text-white">Beyond the Code</h2>
+    <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">My interests outside of classes and projects.</p>
+    <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2">
+      <div class="rounded-xl bg-slate-50 p-8 shadow-lg dark:bg-slate-700/50">
+        <h3 class="text-2xl font-semibold dark:text-white">Kabaddi</h3>
+        <p class="mt-2 text-slate-600 dark:text-slate-300">An intense, traditional sport that teaches teamwork, strategy, and resilience.</p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-8 shadow-lg dark:bg-slate-700/50">
+        <h3 class="text-2xl font-semibold dark:text-white">Dance</h3>
+        <p class="mt-2 text-slate-600 dark:text-slate-300">A passion for creative expression, discipline, and storytelling through movement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fade-in-section bg-slate-900 py-24 sm:py-32 dark:bg-slate-900">
+  <div class="container mx-auto max-w-2xl px-4 text-center">
+    <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Get In Touch</h2>
+    <p class="mt-4 text-lg text-slate-300">
+      I'm always open to discussing new projects, creative ideas, or opportunities.
+      Send me a message and let's connect!
+    </p>
+    
+    <form id="contact-form" action="https://formspree.io/f/xkgpkznq" method="POST" class="mt-12 max-w-lg mx-auto text-left space-y-6">
+      <div>
+        <label for="name" class="block text-sm font-medium text-slate-300">Your Name</label>
+        <div class="mt-1">
+          <input type="text" name="name" id="name" required class="w-full rounded-md border-slate-700 bg-slate-800 text-white shadow-sm focus:border-blue-500 focus:ring-blue-500">
+        </div>
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium text-slate-300">Your Email</label>
+        <div class="mt-1">
+          <input type="email" name="email" id="email" required class="w-full rounded-md border-slate-700 bg-slate-800 text-white shadow-sm focus:border-blue-500 focus:ring-blue-500">
+        </div>
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium text-slate-300">Message</label>
+        <div class="mt-1">
+          <textarea id="message" name="message" rows="4" required class="w-full rounded-md border-slate-700 bg-slate-800 text-white shadow-sm focus:border-blue-500 focus:ring-blue-500"></textarea>
+        </div>
+      </div>
+      <div>
+        <button type="submit" class="flex w-full items-center justify-center rounded-lg bg-blue-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition-all hover:bg-blue-700">
+          Send Message
+        </button>
+      </div>
+    </form>
+    
+    <h3 class="mt-16 text-xl font-semibold text-white">Find me on...</h3>
+    
+    <div class="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2">
+      <div class="rounded-xl bg-slate-800 p-8 text-left transition-all duration-300 hover:bg-slate-700/50">
+        <div class="flex items-center">
+          <svg class="h-6 w-6 text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.165 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.026 2.747-1.026.546 1.379.202 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.85-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0 0 22 12c0-5.523-4.477-10-10-10Z" clip-rule="evenodd" /></svg>
+          <h3 class="ml-3 text-xl font-semibold text-white">GitHub</h3>
+        </div>
+        <a id="contact-github-link" href="#" target="_blank" rel="noopener noreferrer" class="mt-3 block text-base text-blue-400 hover:text-blue-300">View Profile &rarr;</a>
+      </div>
+      
+      <div class="rounded-xl bg-slate-800 p-8 text-left transition-all duration-300 hover:bg-slate-700/50">
+        <div class="flex items-center">
+          <svg class="h-6 w-6 text-blue-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.98 3.5C4.98 4.881 3.87 6 2.49 6S0 4.881 0 3.5C0 2.119 1.11 1 2.49 1s2.49 1.119 2.49 3.5zM0.49 7.9H4.49V23.9H0.49zM7.98 7.9H11.98V10.15H11.9C12.8 8.6 14.94 7.5 17.61 7.5c4.7 0 5.89 3.1 5.89 7.15V23.9H19.5V15.5C19.5 13.57 19.12 11.6 16.93 11.6c-2.52 0-3.43 1.7-3.43 3.9V23.9H9.98L9.98 7.9H7.98z"/>
+          </svg>
+          <h3 class="ml-3 text-xl font-semibold text-white">LinkedIn</h3>
+        </div>
+        <a id="contact-linkedin-link" href="#" target="_blank" rel="noopener noreferrer" class="mt-3 block text-base text-blue-400 hover:text-blue-300">View Profile &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-slate-900 py-12">
+  <div class="container mx-auto flex flex-col items-center justify-between px-4 sm:flex-row">
+    <div class="flex items-center">
+      <svg class="h-8 w-8 text-blue-600" fill="none" stroke-width="2" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="m6.75 7.5 3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0 0 21 18V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v12a2.25 2.25 0 0 0 2.25 2.25Z"></path></svg>
+      <span class="ml-2 text-lg font-semibold text-white">Akshara Daram</span>
+    </div>
+    <div class="mt-6 flex space-x-6 sm:mt-0">
+      <a id="footer-github" href="#" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">
+        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.165 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.026 2.747-1.026.546 1.379.202 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.85-2.339 4.695-4.566 4.942.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0 0 22 12c0-5.523-4.477-10-10-10Z" clip-rule="evenodd" /></svg>
+      </a>
+      <a id="footer-linkedin" href="#" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">
+        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4.98 3.5C4.98 4.881 3.87 6 2.49 6S0 4.881 0 3.5C0 2.119 1.11 1 2.49 1s2.49 1.119 2.49 3.5zM0.49 7.9H4.49V23.9H0.49zM7.98 7.9H11.98V10.15H11.9C12.8 8.6 14.94 7.5 17.61 7.5c4.7 0 5.89 3.1 5.89 7.15V23.9H19.5V15.5C19.5 13.57 19.12 11.6 16.93 11.6c-2.52 0-3.43 1.7-3.43 3.9V23.9H9.98L9.98 7.9H7.98z"/>
+        </svg>
+      </a>
+      <a id="footer-email" href="#" class="text-slate-400 hover:text-white">
+        <svg class="h-6 w-6" fill="none" stroke-width="1.5" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"></path></svg>
+      </a>
+    </div>
+  </div>
+  <div class="container mx-auto mt-6 border-t border-slate-700 pt-6 text-center">
+    <p class="text-sm text-slate-400">
+      &copy; <span id="year"></span> Akshara Daram. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+
+<div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+  <div id="modalOverlay" class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+  <div class="relative z-10 w-full max-w-2xl transform-gpu rounded-xl bg-white p-6 shadow-2xl md:p-8 dark:bg-slate-800">
+    <div class="flex items-start justify-between">
+      <h3 id="modalTitle" class="text-2xl font-semibold text-slate-900 dark:text-white"></h3>
+      <button id="modalClose" class="text-slate-400 hover:text-slate-600 dark:text-slate-300 dark:hover:text-white">
+        <svg class="h-6 w-6" fill="none" stroke-width="1.5" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    
+    <div class="mt-6 space-y-6">
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-500">The Problem</h4>
+        <p id="modalProblem" class="mt-2 text-base text-slate-600 dark:text-slate-300"></p>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-500">The Challenge</h4>
+        <p id="modalChallenge" class="mt-2 text-base text-slate-600 dark:text-slate-300"></p>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-500">Key Takeaway</h4>
+        <p id="modalTakeaway" class="mt-2 text-base text-slate-600 dark:text-slate-300"></p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/lucide-react@latest/dist/umd/lucide-react.js"></script>
+
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

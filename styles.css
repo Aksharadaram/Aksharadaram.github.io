@@ -1,0 +1,84 @@
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Base styles are set by Tailwind in the <head> */
+}
+
+
+.animated-gradient-text {
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-animation 6s ease infinite;
+}
+
+/* Keyframes for the gradient animation */
+@keyframes gradient-animation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+.Typewriter__cursor {
+    color: #3b82f6; 
+    animation: Typewriter-blink 1s infinite;
+}
+@keyframes Typewriter-blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fade-in animation for sections */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-card:hover {
+    /* Tailwind classes 'transition', 'hover:-translate-y-1', 'hover:shadow-xl' in script.js handle this */
+}
+
+
+
+/* This style ensures the modal is displayed as a flex container when 'hidden' is removed */
+#projectModal.flex {
+    display: flex;
+}
+
+/* Add a subtle animation for the modal content appearing */
+#projectModal .relative {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+
+#projectModal.flex .relative {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Add a fade-in for the overlay */
+#modalOverlay {
+    opacity: 0;
+    transition: opacity 0.2s ease-out;
+}
+
+#projectModal.flex #modalOverlay {
+    opacity: 1;
+}
