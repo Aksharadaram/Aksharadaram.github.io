@@ -147,7 +147,7 @@
         {
             "degree": "CLASS X (SSC)",
             "institution": "Sri Chaitanya high School, Kompally, Hyderabad",
-            "year": "2023",
+            "year": "2021",
             "score": "10 CGPA",
             "coursework": ["General Science", "Mathematics", "Social Studies"]
         }
@@ -164,4 +164,5 @@
             "description": "Featured in the monthly 'Community Spotlight' for developing and sharing a C-based Pharmacy Management project with the community."
         }
     ]
+
 }
